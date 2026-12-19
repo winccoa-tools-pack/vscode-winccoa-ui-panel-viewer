@@ -558,7 +558,7 @@
     "@vscode/test-electron": "^2.5.2",
     "@vscode/vsce": "^4.1.1",
     "eslint": "^10.1.0",
-    "glob": "^13.0.3",
+    "glob": "^14.0.6",
     "globals": "^17.11.0",
     "markdownlint-cli": "^0.50.1",
     "mocha": "^11.7.5",
