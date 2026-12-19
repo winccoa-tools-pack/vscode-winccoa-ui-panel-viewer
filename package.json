@@ -552,8 +552,8 @@
     "@types/mocha": "^10.0.6",
     "@types/node": "^25.3.3",
     "@types/vscode": "^1.120.0",
-    "@typescript-eslint/eslint-plugin": "^8.57.2",
-    "@typescript-eslint/parser": "^8.57.2",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
     "@vscode/test-cli": "^0.0.12",
     "@vscode/test-electron": "^2.5.2",
     "@vscode/vsce": "^3.9.1",
@@ -596,7 +596,7 @@
   },
   "dependencies": {
     "@winccoa-tools-pack/npm-winccoa-core": "0.2.6",
-    "@winccoa-tools-pack/npm-winccoa-ui-pnl-xml": "^0.1.0",
-    "@winccoa-tools-pack/npm-winccoa-syntax-check": "^0.1.0"
+    "@winccoa-tools-pack/npm-winccoa-syntax-check": "^0.1.0",
+    "@winccoa-tools-pack/npm-winccoa-ui-pnl-xml": "^0.1.0"
   }
 }
