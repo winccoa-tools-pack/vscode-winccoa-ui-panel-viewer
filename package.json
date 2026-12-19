@@ -550,7 +550,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/mocha": "^10.0.6",
-    "@types/node": "^25.3.3",
+    "@types/node": "^25.9.13",
     "@types/vscode": "^1.120.0",
     "@typescript-eslint/eslint-plugin": "^8.57.2",
     "@typescript-eslint/parser": "^8.57.2",
@@ -565,7 +565,7 @@
     "prettier": "^3.8.1",
     "ts-loader": "^9.6.0",
     "ts-node": "^10.9.2",
-    "typescript": "^6.0.2",
+    "typescript": "^6.0.3",
     "webpack": "^5.105.3",
     "webpack-cli": "^7.0.2"
   },
