@@ -3,7 +3,7 @@
   "displayName": "WinCC OA UI Panel Viewer",
   "description": "Read-only viewer for WinCC OA .pnl panel files with structure tree, properties, scripts, and preview launcher.",
   "publisher": "winccoa-tools-pack",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "author": "winccoa-tools-pack",
   "license": "MIT",
   "icon": "resources/icon.png",
@@ -550,24 +550,24 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/mocha": "^10.0.6",
-    "@types/node": "^25.3.3",
-    "@types/vscode": "^1.107.0",
-    "@typescript-eslint/eslint-plugin": "^8.57.2",
-    "@typescript-eslint/parser": "^8.57.2",
-    "@vscode/test-cli": "^0.0.12",
+    "@types/node": "^25.9.13",
+    "@types/vscode": "^1.120.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "@vscode/test-cli": "^0.0.16",
     "@vscode/test-electron": "^2.5.2",
-    "@vscode/vsce": "^3.7.1",
+    "@vscode/vsce": "^4.1.1",
     "eslint": "^10.1.0",
-    "glob": "^13.0.3",
-    "globals": "^17.4.0",
-    "markdownlint-cli": "^0.48.0",
+    "glob": "^14.0.6",
+    "globals": "^17.11.0",
+    "markdownlint-cli": "^0.50.1",
     "mocha": "^11.7.5",
     "prettier": "^3.8.1",
-    "ts-loader": "^9.5.4",
+    "ts-loader": "^9.6.0",
     "ts-node": "^10.9.2",
-    "typescript": "^5.2.0",
+    "typescript": "^6.0.3",
     "webpack": "^5.105.3",
-    "webpack-cli": "^6.0.1"
+    "webpack-cli": "^7.0.2"
   },
   "overrides": {
     "diff": "8.0.3",
@@ -595,8 +595,8 @@
     "winccoaImage": "mpokornyetm/winccoa-tools-pack-npm-winccoa-core:npm-winccoa-core"
   },
   "dependencies": {
-    "@winccoa-tools-pack/npm-winccoa-core": "0.2.6",
-    "@winccoa-tools-pack/npm-winccoa-ui-pnl-xml": "^0.1.0",
-    "@winccoa-tools-pack/npm-winccoa-syntax-check": "^0.1.0"
+    "@winccoa-tools-pack/npm-winccoa-core": "2.0.11",
+    "@winccoa-tools-pack/npm-winccoa-syntax-check": "^0.1.0",
+    "@winccoa-tools-pack/npm-winccoa-ui-pnl-xml": "^0.1.0"
   }
 }

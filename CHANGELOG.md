@@ -5,6 +5,57 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.6] - 2026-12-23
+
+### Added
+
+- Enhance Dependabot auto-merge workflow with patch approval and labeling (#82)
+- Add rebase-open-prs workflow (#59)
+
+### Fixed
+
+- bump typescript-eslint to a version that supports TypeScript 6 (#105)
+- auto-merge major Dependabot updates (#118)
+- update GitHub token secret from GH_TOKEN to GH_PAT in rebase-open-prs workflow
+- update GitHub token secret in rebase-open-prs workflow
+
+### Changed
+
+- deps-dev(deps-dev): bump glob from 13.0.6 to 14.0.6 (#114)
+- deps-dev(deps-dev): bump the typescript group across 1 directory with 2 updates (#109)
+- deps-dev(deps-dev): bump qs from 6.15.2 to 6.17.2 (#117)
+- bump @winccoa-tools-pack/npm-winccoa-core (#107)
+- bump css-what and @vscode/vsce (#110)
+- bump smol-toml and markdownlint-cli (#116)
+- deps-dev(deps-dev): bump terser from 5.46.0 to 5.51.4 (#112)
+- deps-dev(deps-dev): bump @vscode/test-cli (#108)
+- add pull request activity labels (#119)
+- align .github with the template (workflows, rulesets, settings) (#104)
+- deps-dev(deps-dev): bump globals from 17.4.0 to 17.11.0 (#69)
+- DEPENDABOT_COMMAND_TOKEN
+- auth
+- remove
+- hopefully works
+- perm
+- again dbg
+- debug
+- bump actions/github-script from 8 to 9 (#65)
+- deps-dev(deps-dev): bump fast-uri from 3.1.0 to 3.1.6 (#81)
+- deps-dev(deps-dev): bump brace-expansion from 1.1.12 to 1.1.18 (#80)
+- deps-dev(deps-dev): bump @vscode/vsce from 3.7.1 to 3.9.1 (#66)
+- bump uuid and @azure/identity (#68)
+- bump js-yaml and markdownlint-cli (#79)
+- deps-dev(deps-dev): bump typescript from 5.9.3 to 6.0.2 (#58)
+- deps-dev(deps-dev): bump webpack-cli from 6.0.1 to 7.0.2 (#57)
+- deps-dev(deps-dev): bump form-data from 4.0.5 to 4.0.6 (#75)
+- deps-dev(deps-dev): bump the typescript group across 1 directory with 2 updates (#60)
+- deps-dev(deps-dev): bump lodash from 4.17.23 to 4.18.1 (#62)
+- deps-dev(deps-dev): bump tmp from 0.2.5 to 0.2.7 (#73)
+- deps-dev(deps-dev): bump qs from 6.15.0 to 6.15.2 (#71)
+- bump js-yaml and markdownlint-cli (#78)
+- fix spelling errors and PR target branch (#67)
+- bump picomatch from 2.3.1 to 2.3.2 (#53)
+
 ## [0.2.5] - 2026-03-26
 
 ### Added
@@ -94,9 +145,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - upmerge main to develop (#51)
 - Upmerge (#49)
 - corrected
-- reeomove broken files
+- remove broken files
 - load test
-- no promt
+- no prompt
 - format
 - remove unused imports and variables in example unit test
 - fix example tests
