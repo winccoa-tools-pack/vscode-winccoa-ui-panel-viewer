@@ -37,8 +37,7 @@ export function getSelectedProject(): ProjEnvProject | null {
     }
 
     const currentSelectedProject = coreExtension.exports.getCurrentProject() as
-        | ProjectInfo
-        | undefined;
+        ProjectInfo | undefined;
 
     if (!currentSelectedProject) {
         vscode.window.showWarningMessage(
