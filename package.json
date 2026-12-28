@@ -596,7 +596,7 @@
   },
   "dependencies": {
     "@winccoa-tools-pack/npm-winccoa-core": "2.0.11",
-    "@winccoa-tools-pack/npm-winccoa-syntax-check": "^0.1.0",
+    "@winccoa-tools-pack/npm-winccoa-syntax-check": "^1.0.7",
     "@winccoa-tools-pack/npm-winccoa-ui-pnl-xml": "^0.1.3"
   }
 }
